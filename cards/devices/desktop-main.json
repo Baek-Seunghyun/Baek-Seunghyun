@@ -1,14 +1,14 @@
 {
   "version": 2,
   "device": "desktop-main",
-  "updatedAt": "2026-12-27T00:01:29.368Z",
+  "updatedAt": "2026-12-28T00:02:37.793Z",
   "totals": {
-    "totalTokens": 137483467222,
-    "inputTokens": 532497577,
-    "outputTokens": 555099571,
-    "cacheCreationTokens": 3643411562,
-    "cacheReadTokens": 132752139627,
-    "totalCost": 96471.68575820506
+    "totalTokens": 138360170873,
+    "inputTokens": 540676847,
+    "outputTokens": 559594132,
+    "cacheCreationTokens": 3672878534,
+    "cacheReadTokens": 133586702475,
+    "totalCost": 97101.30190919006
   },
   "daily": [
     {
@@ -8717,41 +8717,92 @@
     },
     {
       "period": "2026-12-27",
-      "totalTokens": 318897469,
-      "inputTokens": 3037836,
-      "outputTokens": 1807272,
-      "cacheCreationTokens": 9299351,
-      "cacheReadTokens": 304753010,
-      "totalCost": 222.24682650000005,
+      "totalTokens": 933510585,
+      "inputTokens": 9189251,
+      "outputTokens": 4642697,
+      "cacheCreationTokens": 26444470,
+      "cacheReadTokens": 893234167,
+      "totalCost": 657.2751836850009,
       "modelBreakdowns": [
         {
           "modelName": "claude-opus-5-6",
-          "cost": 130.52215340000006,
+          "cost": 363.7494980000009,
           "totalTokens": 0,
-          "inputTokens": 2064,
-          "outputTokens": 1188595,
-          "cacheCreationTokens": 9063853,
-          "cacheReadTokens": 206649692,
+          "inputTokens": 5674,
+          "outputTokens": 3252242,
+          "cacheCreationTokens": 26057140,
+          "cacheReadTokens": 551730185,
           "totalCost": 0
         },
         {
           "modelName": "gpt-6.3-astra",
-          "cost": 88.6120596,
+          "cost": 290.23092439999994,
           "totalTokens": 0,
-          "inputTokens": 3035712,
-          "outputTokens": 411605,
+          "inputTokens": 9183503,
+          "outputTokens": 1165095,
           "cacheCreationTokens": 0,
-          "cacheReadTokens": 97105503,
+          "cacheReadTokens": 340414337,
           "totalCost": 0
         },
         {
           "modelName": "claude-sonnet-5-6",
-          "cost": 3.1126134999999997,
+          "cost": 3.2711583999999996,
           "totalTokens": 0,
-          "inputTokens": 60,
-          "outputTokens": 207072,
-          "cacheCreationTokens": 235498,
-          "cacheReadTokens": 997815,
+          "inputTokens": 62,
+          "outputTokens": 209636,
+          "cacheCreationTokens": 268707,
+          "cacheReadTokens": 998464,
+          "totalCost": 0
+        },
+        {
+          "modelName": "claude-haiku-5-5",
+          "cost": 0.023602885,
+          "totalTokens": 0,
+          "inputTokens": 12,
+          "outputTokens": 15724,
+          "cacheCreationTokens": 118623,
+          "cacheReadTokens": 91181,
+          "totalCost": 0
+        }
+      ]
+    },
+    {
+      "period": "2026-12-28",
+      "totalTokens": 262090535,
+      "inputTokens": 2027855,
+      "outputTokens": 1659136,
+      "cacheCreationTokens": 12321853,
+      "cacheReadTokens": 246081691,
+      "totalCost": 194.58779380000016,
+      "modelBreakdowns": [
+        {
+          "modelName": "claude-opus-5-6",
+          "cost": 143.25771400000014,
+          "totalTokens": 0,
+          "inputTokens": 2380,
+          "outputTokens": 1208630,
+          "cacheCreationTokens": 12070529,
+          "cacheReadTokens": 191155355,
+          "totalCost": 0
+        },
+        {
+          "modelName": "gpt-6.3-astra",
+          "cost": 47.94857439999999,
+          "totalTokens": 0,
+          "inputTokens": 2025411,
+          "outputTokens": 223782,
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 53837922,
+          "totalCost": 0
+        },
+        {
+          "modelName": "claude-sonnet-5-6",
+          "cost": 3.3815053999999996,
+          "totalTokens": 0,
+          "inputTokens": 64,
+          "outputTokens": 226724,
+          "cacheCreationTokens": 251324,
+          "cacheReadTokens": 1088414,
           "totalCost": 0
         }
       ]
