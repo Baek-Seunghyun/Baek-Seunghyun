@@ -1,14 +1,14 @@
 {
   "version": 2,
   "device": "desktop-main",
-  "updatedAt": "2027-01-01T00:02:54.916Z",
+  "updatedAt": "2027-01-02T00:02:21.338Z",
   "totals": {
-    "totalTokens": 154364119945,
-    "inputTokens": 705252283,
-    "outputTokens": 616181930,
-    "cacheCreationTokens": 3913538592,
-    "cacheReadTokens": 149128828255,
-    "totalCost": 108789.71761291506
+    "totalTokens": 156415154537,
+    "inputTokens": 738155582,
+    "outputTokens": 619878297,
+    "cacheCreationTokens": 3915057481,
+    "cacheReadTokens": 151141744292,
+    "totalCost": 110324.90863041506
   },
   "daily": [
     {
@@ -9082,21 +9082,21 @@
     },
     {
       "period": "2027-01-01",
-      "totalTokens": 855042252,
-      "inputTokens": 7606108,
-      "outputTokens": 3019435,
+      "totalTokens": 2260210003,
+      "inputTokens": 27342200,
+      "outputTokens": 5600842,
       "cacheCreationTokens": 11522888,
-      "cacheReadTokens": 832893821,
-      "totalCost": 638.8594006000001,
+      "cacheReadTokens": 2215744073,
+      "totalCost": 1652.9441777000002,
       "modelBreakdowns": [
         {
           "modelName": "gpt-6.3-astra",
-          "cost": 433.0061612,
+          "cost": 1446.5174936,
           "totalTokens": 0,
-          "inputTokens": 7444621,
-          "outputTokens": 1144274,
+          "inputTokens": 27013121,
+          "outputTokens": 3721379,
           "cacheCreationTokens": 0,
-          "cacheReadTokens": 582690608,
+          "cacheReadTokens": 1963588453,
           "totalCost": 0
         },
         {
@@ -9121,12 +9121,53 @@
         },
         {
           "modelName": "gpt-6.2-sol",
-          "cost": 0.9096392,
+          "cost": 1.4830838999999998,
           "totalTokens": 0,
-          "inputTokens": 159271,
-          "outputTokens": 12088,
+          "inputTokens": 326863,
+          "outputTokens": 16390,
           "cacheCreationTokens": 0,
-          "cacheReadTokens": 4702172,
+          "cacheReadTokens": 6654579,
+          "totalCost": 0
+        }
+      ]
+    },
+    {
+      "period": "2027-01-02",
+      "totalTokens": 645866841,
+      "inputTokens": 13167207,
+      "outputTokens": 1114960,
+      "cacheCreationTokens": 1518889,
+      "cacheReadTokens": 630065785,
+      "totalCost": 521.1062404,
+      "modelBreakdowns": [
+        {
+          "modelName": "gpt-6.3-astra",
+          "cost": 506.2019756,
+          "totalTokens": 0,
+          "inputTokens": 13167045,
+          "outputTokens": 1100399,
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 617759361,
+          "totalCost": 0
+        },
+        {
+          "modelName": "claude-opus-5-6",
+          "cost": 14.835264799999996,
+          "totalTokens": 0,
+          "inputTokens": 160,
+          "outputTokens": 14455,
+          "cacheCreationTokens": 1510530,
+          "cacheReadTokens": 12306424,
+          "totalCost": 0
+        },
+        {
+          "modelName": "claude-opus-5-5",
+          "cost": 0.069,
+          "totalTokens": 0,
+          "inputTokens": 2,
+          "outputTokens": 106,
+          "cacheCreationTokens": 8359,
+          "cacheReadTokens": 0,
           "totalCost": 0
         }
       ]
